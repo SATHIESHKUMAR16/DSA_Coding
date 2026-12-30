@@ -20,6 +20,7 @@ All Dsa patterns
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/SATHIESHKUMAR16/DSA_Coding/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/SATHIESHKUMAR16/DSA_Coding/tree/master/0022-generate-parentheses) |
+| [0068-text-justification](https://github.com/SATHIESHKUMAR16/DSA_Coding/tree/master/0068-text-justification) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -37,4 +38,12 @@ All Dsa patterns
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/SATHIESHKUMAR16/DSA_Coding/tree/master/0017-letter-combinations-of-a-phone-number) |
+## Array
+|  |
+| ------- |
+| [0068-text-justification](https://github.com/SATHIESHKUMAR16/DSA_Coding/tree/master/0068-text-justification) |
+## Simulation
+|  |
+| ------- |
+| [0068-text-justification](https://github.com/SATHIESHKUMAR16/DSA_Coding/tree/master/0068-text-justification) |
 <!---LeetCode Topics End-->
