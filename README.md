@@ -18,6 +18,7 @@ All Dsa patterns
 ## String
 |  |
 | ------- |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/SATHIESHKUMAR16/DSA_Coding/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/SATHIESHKUMAR16/DSA_Coding/tree/master/0022-generate-parentheses) |
 ## Dynamic Programming
 |  |
@@ -26,9 +27,14 @@ All Dsa patterns
 ## Backtracking
 |  |
 | ------- |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/SATHIESHKUMAR16/DSA_Coding/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/SATHIESHKUMAR16/DSA_Coding/tree/master/0022-generate-parentheses) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/SATHIESHKUMAR16/DSA_Coding/tree/master/0022-generate-parentheses) |
+## Hash Table
+|  |
+| ------- |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/SATHIESHKUMAR16/DSA_Coding/tree/master/0017-letter-combinations-of-a-phone-number) |
 <!---LeetCode Topics End-->
